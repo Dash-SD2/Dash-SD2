@@ -6,8 +6,11 @@
 </p>
 
 <p align="center">
+  <a href="https://six-lens-data-studio.lovable.app"><img src="https://img.shields.io/badge/Portfolio-0F2B4C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/[ton-identifiant]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
+
+<p align="center">🏆 <b>1er prix</b> du hackathon « Vie étudiante et jeunesse du Cantal » (UCA · MAEEF · collectivités locales)</p>
 
 ---
 
@@ -23,8 +26,12 @@
 | Projet | En bref | Stack |
 |---|---|---|
 | ⚫⚪ [**Analyse des ouvertures au jeu de go**](https://github.com/Dash-SD2/analyse-ouvertures-go) | Pipeline Python qui détecte automatiquement les séquences tactiques récurrentes dans un corpus de parties professionnelles (format SGF), avec export Excel prêt pour Power BI | Python · pandas · openpyxl · Power BI |
-| 🧹 [**Nettoyage de données clients**](https://github.com/Dash-SD2/nettoyage-donnees-clients) | Nettoyage, enrichissement et fusion de deux fichiers clients d'une enseigne de supermarché, avec journal des modifications horodaté | Python · pandas |
+| 🧹 [**Nettoyage de données clients**](https://github.com/Dash-SD2/nettoyage-donnees-clients) | Nettoyage et enrichissement de deux fichiers clients d'une enseigne de supermarché (médiane, mode, incohérences, doublons), avec journal des modifications horodaté | Python · pandas |
+| 📚 [**Livr'Aurillac**](https://six-lens-data-studio.lovable.app/projets/livr-aurillac) | Base de données relationnelle et plateforme collaborative pour les boîtes à livres d'Aurillac : MCD/MLD, normalisation 3NF, requêtes d'agrégation | SQL · MySQL · PHP · PDO |
+| 🏆 [**Hackathon Vie étudiante**](https://six-lens-data-studio.lovable.app/projets/hackathon-vie-etudiante) | **1er prix** : projet d'équipe pour soutenir la vie étudiante dans le Cantal. Ma part : identité visuelle, maquette de l'application et présentation au jury | Maquettage · Présentation |
 | 🏞️ [**Cantal Vivant**](https://github.com/Dash-SD2/cantal-vivant) | Projet d'association et d'application mobile pour répondre au déclin démographique du Cantal, construit à partir de données INSEE et présenté devant un jury | Données INSEE · Identité visuelle · Maquettage |
+
+➡️ Tous mes projets, avec leurs documents, sont présentés sur mon **[portfolio en ligne](https://six-lens-data-studio.lovable.app)**.
 
 ### 🧰 Compétences
 
