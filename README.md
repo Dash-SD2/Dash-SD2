@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://six-lens-data-studio.lovable.app"><img src="https://img.shields.io/badge/Portfolio-0F2B4C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/[ton-identifiant]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/jeancedricclement"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 <p align="center">🏆 <b>1er prix</b> du hackathon « Vie étudiante et jeunesse du Cantal » (UCA · MAEEF · collectivités locales)</p>
