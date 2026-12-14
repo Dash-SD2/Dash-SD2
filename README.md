@@ -2,7 +2,7 @@
 <h3 align="center">Étudiant en BUT Science des Données · IUT Clermont Auvergne (Aurillac)</h3>
 
 <p align="center">
-  🔎 <b>En recherche de stage en data analyse / data science</b> · <i>[période à compléter, ex. avril – juin 2027]</i>
+  🔎 <b>En recherche de stage en data analyse / data science</b> · <i>10 semaines minimum à partir du 5 avril 2027</i>
 </p>
 
 <p align="center">
